@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: heinrich-fashion-staging
+    runtime: docker
+    region: frankfurt
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeployTrigger: "off"
+    healthCheckPath: /health/ready
+    envVars:
+      - key: APP_ENV
+        value: staging
+      - key: DATABASE_URL
+        fromDatabase:
+          name: heinrich-fashion-staging-db
+          property: connectionString
+      - key: STAFF_TOTP_ENCRYPTION_KEY
+        sync: false
+      - key: STAGING_ACCESS_PASSWORD
+        sync: false
+      - key: STAGING_OWNER_EMAIL
+        sync: false
+      - key: STAGING_OWNER_PASSWORD
+        sync: false
+      - key: DB_POOL_SIZE
+        value: "3"
+      - key: DB_MAX_OVERFLOW
+        value: "2"
+      - key: DB_POOL_TIMEOUT_SECONDS
+        value: "5"
+
+databases:
+  - name: heinrich-fashion-staging-db
+    databaseName: heinrich_fashion_staging
+    region: frankfurt
+    plan: free
+    ipAllowList: []

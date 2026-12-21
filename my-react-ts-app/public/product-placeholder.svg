@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Product image unavailable</title>
+  <desc id="desc">Neutral Heinrich Fashion catalogue placeholder.</desc>
+  <rect width="720" height="900" fill="#f0e8df"/>
+  <path d="M210 255h300l60 400H150z" fill="#e3d6ca"/>
+  <path d="M270 255c12 72 168 72 180 0" fill="none" stroke="#b7a394" stroke-width="12"/>
+  <text x="360" y="735" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#60333d">Image coming soon</text>
+</svg>
